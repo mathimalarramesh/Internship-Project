@@ -1,0 +1,96 @@
+body{
+    font-family:Arial, sans-serif;
+    background-color:#FFF8E7;
+    color:#4E342E;
+    margin:0;
+    padding:0;
+}
+header{
+    background-color:#4E342E;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+header h1{
+    margin-bottom:10px;
+}
+nav{
+    background-color:#4E342E;
+    text-align:center;
+    padding:5px;
+}
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:20px;
+    font-size:18px;
+}
+nav a:hover{
+    color:#FFD59A;
+}
+.hero{
+    text-align:center;
+    padding:50px;
+}
+.hero h2{
+    margin-bottom:20px;
+}
+.hero p{
+    width:500px;
+    margin:auto;
+    line-height:30px;
+}
+.special{
+    text-align: center;
+}
+special h2{
+    margin-bottom:30px;
+
+}
+.main{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.pop{
+    padding: 15px;
+    width: 250px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 5px rgb(112, 110, 110);
+}
+.pop img{
+    width: 200px;
+    height: 200px;
+    border-radius: 5px;
+}
+.why{
+    padding:40px;
+    text-align:center;
+}
+.why h2{
+    margin-left: 50px;
+    margin-bottom:20px;
+}
+.why li{
+    list-style: none;
+    padding:10px;
+    font-size:18px;
+    font-weight: lighter;
+}
+footer{
+    background-color:#4E342E;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+.social{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+ }
+.social svg{
+    width: 45px;
+    margin-right: 20px;
+ }

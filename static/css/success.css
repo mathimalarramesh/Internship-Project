@@ -1,0 +1,59 @@
+body{
+    background: linear-gradient(135deg, #fdf6ec, #ecd9c6, #6f4e37);
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+#success{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    background-color: #ffffffcc;
+    border-radius: 30px;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.2);
+    animation: success 1s ease-in 1;
+}
+#success p{
+    color: #6f4e37;
+    margin: 5px 0;
+    font-size: 16px;
+}
+#success button{
+    color: white;
+    background-color: #6f4e37;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    text-decoration: none;
+    transition: background-color 0.2s ease;
+}
+#success button:hover{
+    background-color: #4b2e1e;
+}
+#thanks img{
+    width: 150px;
+    height: 100px;
+    padding: 20px;
+}
+#success h2{
+    color: #6f4e37;
+    text-align: center;
+}
+@keyframes success{
+    from{
+        transform: scale(0.5);
+        opacity: 0;
+    }
+    to{
+        transform: scale(1);
+        opacity: 1;
+    }
+}
