@@ -26,6 +26,7 @@ SECRET_KEY = 'django-insecure-=5wshcmiz*66pkeme94@8_tec4a(-e253jyohz4ub&pyo&g*-(
 DEBUG = True
 
 ALLOWED_HOSTS = [
+    'internship-project-mathi21.vercel.app',
     'internship-project-21.vercel.app',
     'internship-project-21-chm1ftonh-mathi21.vercel.app',
     'internship-project-pesc.vercel.app',
