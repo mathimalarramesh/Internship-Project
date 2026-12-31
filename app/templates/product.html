@@ -28,7 +28,9 @@
     <div class="contain">
     {% for i in p %}
     <div class="card">
-        <img src="{{ i.menu_image.url }}">
+        {% with 'image/'|add:i.menu_image.name as image_path %}
+        <img src="{% static image_path %}" alt="{{ i.menu_name }}">
+        {% endwith %}
         <h3>{{ i.menu_name }}</h3>
         <a href="{% url 'menu_detail' i.id %}"><button>View Details</button></a>
     </div>
